@@ -91,6 +91,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0048-rotate-image](https://github.com/Trishn112/LeetCode/tree/master/0048-rotate-image) |
 | [0096-unique-binary-search-trees](https://github.com/Trishn112/LeetCode/tree/master/0096-unique-binary-search-trees) |
+| [0326-power-of-three](https://github.com/Trishn112/LeetCode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/Trishn112/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0973-k-closest-points-to-origin](https://github.com/Trishn112/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 ## Matrix
@@ -163,4 +164,8 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Trishn112/LeetCode/tree/master/0621-task-scheduler) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/Trishn112/LeetCode/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
