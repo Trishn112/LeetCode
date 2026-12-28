@@ -54,6 +54,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Trishn112/LeetCode/tree/master/0012-integer-to-roman) |
 | [0041-first-missing-positive](https://github.com/Trishn112/LeetCode/tree/master/0041-first-missing-positive) |
 | [0242-valid-anagram](https://github.com/Trishn112/LeetCode/tree/master/0242-valid-anagram) |
 | [0621-task-scheduler](https://github.com/Trishn112/LeetCode/tree/master/0621-task-scheduler) |
@@ -92,6 +93,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Trishn112/LeetCode/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/Trishn112/LeetCode/tree/master/0048-rotate-image) |
 | [0096-unique-binary-search-trees](https://github.com/Trishn112/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0326-power-of-three](https://github.com/Trishn112/LeetCode/tree/master/0326-power-of-three) |
@@ -117,6 +119,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Trishn112/LeetCode/tree/master/0012-integer-to-roman) |
 | [0242-valid-anagram](https://github.com/Trishn112/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
