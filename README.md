@@ -41,6 +41,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Trishn112/LeetCode/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/Trishn112/LeetCode/tree/master/0016-3sum-closest) |
 | [0041-first-missing-positive](https://github.com/Trishn112/LeetCode/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/Trishn112/LeetCode/tree/master/0048-rotate-image) |
@@ -54,6 +55,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Trishn112/LeetCode/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Trishn112/LeetCode/tree/master/0012-integer-to-roman) |
 | [0041-first-missing-positive](https://github.com/Trishn112/LeetCode/tree/master/0041-first-missing-positive) |
 | [0242-valid-anagram](https://github.com/Trishn112/LeetCode/tree/master/0242-valid-anagram) |
